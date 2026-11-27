@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace drop",
+    "description": "Add a workspace without the picker: drag a folder from File Explorer onto the DeepSeek Harness window and it joins the workspace list, or right-click a folder in Explorer and choose Open in DSH. In the Desktop app a folder dropped on the chat composer still becomes a file reference; drop it anywhere else to register it. The Host half drains a small intake queue that the Explorer helper writes and installs (or removes) the per-user Explorer context-menu entries; nothing leaves the machine and no folder is ever moved, changed, or deleted.",
+    "detail": "docs/DETAIL.md"
+  }
+}

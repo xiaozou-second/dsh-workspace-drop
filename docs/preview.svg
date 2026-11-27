@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="18" fill="#f4f5f7"/>
+  <rect x="120" y="96" width="720" height="360" rx="16" fill="#ffffff" stroke="#e3e5e8"/>
+  <rect x="120" y="96" width="176" height="360" rx="16" fill="#f8f9fa"/>
+  <rect x="148" y="132" width="120" height="12" rx="6" fill="#d6d9de"/>
+  <rect x="148" y="164" width="96" height="10" rx="5" fill="#e3e5e8"/>
+  <rect x="148" y="190" width="108" height="10" rx="5" fill="#e3e5e8"/>
+  <rect x="148" y="216" width="84" height="10" rx="5" fill="#e3e5e8"/>
+  <rect x="356" y="132" width="300" height="14" rx="7" fill="#d6d9de"/>
+  <rect x="356" y="170" width="420" height="10" rx="5" fill="#eceef1"/>
+  <rect x="356" y="192" width="380" height="10" rx="5" fill="#eceef1"/>
+  <rect x="356" y="214" width="404" height="10" rx="5" fill="#eceef1"/>
+  <rect x="356" y="374" width="424" height="48" rx="12" fill="#f8f9fa" stroke="#e3e5e8"/>
+  <rect x="392" y="384" width="120" height="28" rx="8" fill="#eceef1"/>
+  <rect x="120" y="96" width="720" height="360" rx="16" fill="#14161c" fill-opacity=".28"/>
+  <rect x="330" y="188" width="300" height="188" rx="18" fill="#ffffff"/>
+  <path d="M455 236a10 10 0 0 1 10-10h22l9 10h34a10 10 0 0 1 10 10v8H455v-18Z" fill="#679EFE"/>
+  <rect x="455" y="246" width="85" height="40" rx="8" fill="#3964FE"/>
+  <path d="M497.5 256v20M487.5 266h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="380" y="304" width="200" height="12" rx="6" fill="#1f2329" fill-opacity=".82"/>
+  <rect x="404" y="332" width="152" height="9" rx="4.5" fill="#6b7688" fill-opacity=".6"/>
+  <rect x="60" y="470" width="252" height="34" rx="10" fill="#1f2329"/>
+  <rect x="74" y="482" width="16" height="10" rx="3" fill="#22a06b"/>
+  <text x="100" y="493" font-family="Segoe UI, sans-serif" font-size="13" fill="#ffffff">Workspace added: projects</text>
+  <text x="714" y="512" font-family="Segoe UI, sans-serif" font-size="13" fill="#9aa0a6">drop anywhere except the composer</text>
+</svg>

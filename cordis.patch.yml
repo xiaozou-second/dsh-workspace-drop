@@ -1,0 +1,22 @@
+# Bundle layer of @xiaozou-wine/workspace-drop: one row that carries both
+# halves (Windows Explorer integration in the Host, drop-to-add in the browser).
+- insert:
+    - id: workspace-drop
+      name: '@xiaozou-wine/workspace-drop'
+      config:
+        # 'auto' installs the Explorer menu only inside the Desktop app; true
+        # forces it (tests, non-Desktop hosts), false removes it.
+        explorerMenu: auto
+        # Also add the entry to a folder's empty background context menu.
+        backgroundMenu: false
+        # Empty uses a Chinese label on Chinese systems and 'Open in DSH' otherwise.
+        menuLabel: ''
+        # Empty uses <DSH_HOME>/workspace-intake.
+        intakeDirectory: ''
+        # How often the Host drains the helper queue, in milliseconds.
+        pollMs: 500
+        # Allow dropping a folder onto the window to register it as a workspace.
+        drag: true
+        # Empty launches the Desktop executable this Host runs in; set an
+        # absolute GUI executable only for a custom install.
+        appExe: ''
